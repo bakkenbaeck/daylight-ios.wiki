@@ -54,3 +54,12 @@
 * Unfortunately, tomorrow will be **%@** shorter than today. Make the most out of it!
 * Sadly, tomorrow will be **%@** shorter than today. Enjoy it while it lasts!
 * Tomorrow will be **%@** shorter than today. But fear not, brighter times ahead!
+
+### Special solstice messages.
+#### Summer
+* Happy summer solstice! Get yourself a healthy summer glow.
+* Happy first day of summer: make the most out of it!
+
+#### Winter
+* Happy winter solstice! The light begins its journey back to full brightness from now on.
+* Have a magical winter solstice! The light will soon brighten up your days again.
