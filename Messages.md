@@ -1,5 +1,7 @@
 ## This is the current list of possible messages we use for both the app, today widget and notifications:
 
+A `%@` indicates a value replacement. And like markdown, we use two asterisks bracketing to indicate a highlight: `**something**`.
+
 ### Day messages.
 
 #### Days are getting longer by more than a minute.
