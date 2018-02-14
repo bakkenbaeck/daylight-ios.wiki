@@ -65,3 +65,11 @@ A `%@` indicates a value replacement. And like markdown, we use two asterisks br
 #### Winter
 * Happy winter solstice! The light begins its journey back to full brightness from now on.
 * Have a magical winter solstice! The light will soon brighten up your days again.
+
+### Weekly summaries
+* The Winter Solstice becomes a distant memory, as we gained **%@** minutes of extra sunlight this past week! 
+* The sun rose **%@** minutes earlier and set **%@** later during the past week, inching us further away from the dark days of winter!
+* OK, daylight is dwindling. Time to bundle up and get out there, the sun is out there for **@%** hours during the coming week!
+* Yes, it’s gloomy outside. It’s time to leave the Misery Olympics and enjoy the dark magic of winter! Ice skating and cocoa, anyone?
+
+
