@@ -69,9 +69,9 @@ A `%@` indicates a value replacement. And like markdown, we use two asterisks br
 ### Weekly summaries
 * The Winter Solstice becomes a distant memory, as we gained **%@** minutes of extra sunlight this past week! 
 * We saw **%@** minutes of daylight during the past week, inching us further away from the dark days of winter!
-* Daylight time increased with **%@** minutes the past few days. It’s allowed to start daydreaming about the long and toasty days of summer! 
+* Daylight time increased with **%@** minutes the past few days. It’s time to start daydreaming about the long and toasty days of summer from now on!
 
-* OK, daylight is dwindling. Time to bundle up and get out there, the sun is out there for **@%** minutes during the coming week!
+* OK, daylight is dwindling. Make sure to bundle up, the sun is out there for **@%** minutes during the coming week!
 * Yes, it’s gloomy outside. It’s time to leave the Misery Olympics and enjoy the dark magic of winter! Ice skating and cocoa, anyone?
 * The chill of winter is in the air. Make sure to get a window seat and start soaking up the **%@** minutes of daylight the coming week! 
 
