@@ -73,7 +73,7 @@ A `%@` indicates a value replacement. And like markdown, we use two asterisks br
 
 * OK, daylight is dwindling. Make sure to bundle up, the sun is out there for **@%** minutes during the coming week!
 * Yes, it’s gloomy outside. It’s time to leave the Misery Olympics and enjoy the dark magic of winter! Ice skating and cocoa, anyone?
-* The chill of winter is in the air. Make sure to get a window seat and start soaking up the **%@** minutes of daylight the coming week! 
+* The chill of winter is in the air. Make sure to get a window seat and start soaking up the **%@** minutes of daylight during the coming week! 
 
 
 
