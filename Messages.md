@@ -68,12 +68,12 @@ A `%@` indicates a value replacement. And like markdown, we use two asterisks br
 
 ### Weekly summaries
 * The Winter Solstice becomes a distant memory, as we gained **%@** minutes of extra sunlight this past week! 
-* We saw **%@** minutes of daylight during the past week, inching us further away from the dark days of winter!
+* We saw **%@** minutes of extra sunlight during the past week, inching us further away from the dark days of winter!
 * Daylight time increased with **%@** minutes the past few days. It’s time to start daydreaming about the long and toasty days of summer from now on!
 
-* OK, daylight is dwindling. Make sure to bundle up, the sun is out there for **@%** minutes during the coming week!
-* Yes, the sun drops and drops. It’s time to leave the Misery Olympics and enjoy all of the **@%** minutes of daylight the coming days! (maybe coming month? to make it feel like a lot?) 
-* The chill of autumn is in the air. Make sure to get a window seat and start soaking up the **%@** minutes of daylight during the coming week! 
-* Noticed how the light is more thick, almost gold, this time of year? Make sure to admire it closely during the **@%** minutes of daylight this week!  
+* OK, daylight is dwindling. Bundle up! That beautiful ball of glowing energy is still out there for many hours during the coming week! 
+* Yes, the sun drops and drops. It’s time to leave the Misery Olympics and start collecting as many sun's rays as possible during the coming week! 
+* The chill of autumn is in the air. Make sure to get a window seat and bask in the glow of the sun during the coming week! 
+* Noticed how the light is thicker, almost gold, this time of year? Make sure to admire it closely during the coming days!  
 
 
